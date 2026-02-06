@@ -1,3 +1,12 @@
+*** Settings ***
+Library     Browser
+Resource    ../resources/keywords/booking_keywords.robot
+
 *** Test Cases ***
-My First Robot Test
-    Log    Hello! My Robot Framework project is working
+Doctor Appointment Booking Flow
+    [Documentation]    Mandatory Automation Flow on Practo [cite: 18]
+    Open Doctors Listing Page
+    Apply Available Tomorrow Filter
+    Open First Doctor Profile
+    Select Next Available Slot
+    Enter Mobile Number

@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Robot Framework results
+log.html
+report.html
+output.xml
+
+# Playwright logs
+playwright-log.txt
+playwright-log-*.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
